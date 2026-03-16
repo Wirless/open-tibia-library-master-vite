@@ -1,0 +1,31 @@
+{
+  "name": "open-tibia-library",
+  "version": "2.0.0",
+  "description": "OpenTibiaLibrary - Item Image Frames Generator",
+  "author": "Gesior.pl (Jerzy Skalski)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/gesior/open-tibia-library.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/jszip": "^3.4.1",
+    "@types/node": "^22.13.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.2.0"
+  }
+}
